@@ -49,7 +49,7 @@ msgstr ""
 #. module: product_warranty
 #: model:ir.model.fields.selection,name:product_warranty.selection__product_template__warranty_type__day
 msgid "Day(s)"
-msgstr ""
+msgstr "Día(s)"
 
 #. module: product_warranty
 #: model:ir.model.fields,help:product_warranty.field_res_company__crm_return_address_id
@@ -121,7 +121,7 @@ msgstr ""
 #. module: product_warranty
 #: model:ir.model.fields.selection,name:product_warranty.selection__product_template__warranty_type__month
 msgid "Month(s)"
-msgstr ""
+msgstr "Mes(es)"
 
 #. module: product_warranty
 #: model:ir.model.fields.selection,name:product_warranty.selection__product_supplierinfo__warranty_return_partner__other
@@ -183,13 +183,13 @@ msgstr ""
 #. module: product_warranty
 #: model_terms:ir.ui.view,arch_db:product_warranty.product_template_extend_warranty
 msgid "Warranty"
-msgstr ""
+msgstr "Garantía"
 
 #. module: product_warranty
 #: model:ir.model.fields,field_description:product_warranty.field_product_product__warranty
 #: model:ir.model.fields,field_description:product_warranty.field_product_template__warranty
 msgid "Warranty Duration"
-msgstr ""
+msgstr "Duración de garantía"
 
 #. module: product_warranty
 #: model:ir.model.fields,field_description:product_warranty.field_product_product__warranty_type
@@ -213,7 +213,7 @@ msgstr ""
 #. module: product_warranty
 #: model:ir.model.fields.selection,name:product_warranty.selection__product_template__warranty_type__week
 msgid "Week(s)"
-msgstr ""
+msgstr "Semana(s)"
 
 #. module: product_warranty
 #: model:ir.model.fields,help:product_warranty.field_product_supplierinfo__warranty_return_other_address
@@ -241,4 +241,4 @@ msgstr ""
 #. module: product_warranty
 #: model:ir.model.fields.selection,name:product_warranty.selection__product_template__warranty_type__year
 msgid "Year(s)"
-msgstr ""
+msgstr "Año(s)"

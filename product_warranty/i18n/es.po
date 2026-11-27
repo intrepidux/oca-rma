@@ -219,7 +219,7 @@ msgstr ""
 #. module: product_warranty
 #: model_terms:ir.ui.view,arch_db:product_warranty.product_supplierinfo_warranty_form_view
 msgid "Warranty informations"
-msgstr "Información de garantía"
+msgstr "Datos de garantía (proveedor)"
 
 #. module: product_warranty
 #: model:ir.model.fields.selection,name:product_warranty.selection__product_template__warranty_type__week
